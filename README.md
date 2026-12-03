@@ -2,6 +2,12 @@
 
 [![Build Status](https://travis-ci.org/spring-petclinic/spring-petclinic-cloud.svg?branch=master)](https://travis-ci.org/spring-petclinic/spring-petclinic-cloud/) [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
+> [!NOTE]
+> Looking for an up-to-date Kubernetes deployment of Spring Petclinic Microservices?
+> A maintained Helm chart is now available directly in [spring-petclinic-microservices](https://github.com/spring-petclinic/spring-petclinic-microservices/tree/main/charts/petclinic) (see [Deploying on Kubernetes with Helm](https://github.com/spring-petclinic/spring-petclinic-microservices#deploying-on-kubernetes-with-helm)).
+>
+> Note that the Helm chart currently deploys the Spring Cloud architecture (with Eureka and Spring Cloud Config), and a Kubernetes-native mode is tracked in [spring-petclinic-microservices#611](https://github.com/spring-petclinic/spring-petclinic-microservices/issues/611).
+
 This microservices branch was initially derived from the [microservices version](https://github.com/spring-petclinic/spring-petclinic-microservices) to demonstrate how to split sample Spring application into [microservices](http://www.martinfowler.com/articles/microservices.html).
 To achieve that goal we use Spring Cloud Gateway, Spring Cloud Circuit Breaker, Spring Cloud Config, Spring Cloud Sleuth, Resilience4j, Micrometer and the Eureka Service Discovery from the [Spring Cloud Netflix](https://github.com/spring-cloud/spring-cloud-netflix) technology stack. While running on Kubernetes, some components (such as Spring Cloud Config and Eureka Service Discovery) are replaced with Kubernetes-native features such as config maps and Kubernetes DNS resolution.
 
